@@ -94,6 +94,14 @@ export const PROJECTS: Project[] = [
     image:
       'Images/Galeri 3 Gambar (4).png',
     id: 'project4',
+  }, 
+  { 
+    name: 'Web Security',
+    description: 'Web Security Guard is a collaborative undergraduate thesis project developed with my teammates as a Chrome Browser Extension to analyze website security and privacy risks. It uses a rule-based analysis system to detect potential security issues, including website permissions, third-party resources, tracking technologies, and suspicious domains. Integrated with a Python-based FastAPI backend, the extension generates risk scores and classifies websites into three categories: Safe, Caution, and Risky, helping users better understand potential security and privacy threats while browsing the web.',
+    link: 'https://github.com/mhadityaps05/websecurity',
+    image:
+      'Images/Gambar Thesis.png',
+    id: 'project4',
   }
 ]
 

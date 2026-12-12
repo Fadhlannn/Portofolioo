@@ -135,19 +135,14 @@ export default function Personal() {
       >
         <div className="space-y-4">
           <p >
-            Hello, I'm Fadhlan Ahmad Radistya, a student at Binus University.
+            Hello, I'm Fadhlan Ahmad Radistya, a Computer Science graduate from BINUS University Bandung.
           </p>
           
           <p className='text-zinc-600 dark:text-zinc-400'>
-            I am a Computer Science student who is very passionate about technology, 
-            and problem solving. 
-            I have a strong fundamental 
-            understanding and hands-on experience in programming, algorithms, and web and app development.
-            I am interested in creating impactful technology solutions and
-            love learning new things in the technology world. 
-            I have skills in mobile development using Android Studio, data normalization, and Python programming. 
-            I am also very interested in the world of data. 
-            I have several skills such as data visualization, data engineering, and data analytics.
+            I have a strong interest in Software Engineering, Web Development, Backend Development, and Software Quality Assurance.
+            I have professional experience as a Fullstack Intern at Primajasa and an IT Staff member at Badan Geologi.
+            I have experience developing web applications using Laravel and PHP, along with knowledge of software testing, test case development, User Acceptance Testing (UAT), and API testing.
+            I am passionate about learning new technologies, continuously improving my technical skills, and collaborating with others to build useful and effective digital solutions.
           </p>
         </div>
       </motion.section>
@@ -259,20 +254,20 @@ export default function Personal() {
   <h3 className="mb-5 text-lg font-medium">Skills</h3>
   <div className="flex flex-wrap gap-3">
     {[
-      "Data Normalization",
       "PHP",
       "Java",
       "HTML",
       "CSS",
       "React js",
+      "Next.js",
       "Data Mining",
       "Python",
-      "Data Visualization",
-      "Data Engineering",
-      "Data Analytics",
       "MySQL",
+      "PostgeSQL",
       "R",
+      "fastAPI",
       "Laravel",
+      "Plywright",
       "javascript"
     ].map((skill) => (
       <span
